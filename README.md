@@ -9,4 +9,4 @@ Este proyecto trata sobre el aprendizaje de herramientas informáticas aplicadas
 * **Nombre:** Jiayu Jiang
 * **Correo electrónico:** [jiayu.jiang@alum.uca.es](mailto:jiayu.jiang@alum.uca.es)
 * **Fecha:** 9 de diciembre de 2026
-campus:Jerez de la Frontera.
+* **campus:** Jerez de la Frontera.
